@@ -30,8 +30,8 @@ settlements in Pureman on the south coast constitute the original Wersing
 settlement, with the settlement on the east coast having occurred later and from
 there further on to the north coast.
 
-<a href="https://cdstar.eva.mpg.de/bitstreams/EAEA0-E711-7436-26C3-0/Map3.jpg">
-<img alt="Map of Papuan languages of Alor and Pantar" src="https://cdstar.eva.mpg.de/bitstreams/EAEA0-E711-7436-26C3-0/web.jpg"/>
+<a href="https://zenodo.org/records/24919617/files/Map3.jpg">
+<img alt="Map of Papuan languages of Alor and Pantar" src="https://zenodo.org/records/24919617/files/Map3.jpg"/>
 </a>
 
 *Map 1*: Papuan languages of Alor and Pantar
@@ -1802,8 +1802,7 @@ Banamtuan, Johnny M. 2018. Metathesis in Wersing: A non-Austronesian language of
 eastern Alor. Paper presented at the Seventh East Nusantara Conference, Kupang
 May 14-15.
 
-Choi, Hannah. 2015. Wersing Maritaing wordlist. LexiRumah. URL:
-[https://lexirumah.model-ling.eu/lexirumah/languages/wers1238-marit](https://lexirumah.model-ling.eu/lexirumah/languages/wers1238-marit)
+Choi, Hannah. 2015. Wersing Maritaing wordlist. LexiRumah.
 
 Donohue, Mark. 1997. Kolana: syllables, (small) words and CV. Unpublished
 manuscript, The Australian National University.
@@ -1823,8 +1822,7 @@ Grimes, Charles E., Tom Therik, Babara Dix Grimes and Max Jacob. 1997. *A Guide
 to the people and languages of Nusa Tenggara.* Kupang, Indonesia: Artha Wacana
 Press.
 
-Holton, Gary. 2010. Wersing Taramana wordlist. LexiRumah. URL:
-[https://lexirumah.model-ling.eu/lexirumah/sources/holton10](https://lexirumah.model-ling.eu/lexirumah/sources/holton10)
+Holton, Gary. 2010. Wersing Taramana wordlist. LexiRumah.
 
 Holton, Gary. 2014. Kinship in the Alor-Pantar languages. In Marian Klamer
 (ed.), *The Alor-Pantar languages: History and Typology*, 199–245. Berlin:
